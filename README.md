@@ -1,5 +1,4 @@
 
-
 Projekt -  gra Arkanoid 
 Autor: s208835 (gr. IV)
 

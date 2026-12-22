@@ -1,0 +1,3 @@
+C:/Users/JanSk/Desktop/LAB4/build/CMakeFiles/Arkanoid.dir
+C:/Users/JanSk/Desktop/LAB4/build/CMakeFiles/edit_cache.dir
+C:/Users/JanSk/Desktop/LAB4/build/CMakeFiles/rebuild_cache.dir

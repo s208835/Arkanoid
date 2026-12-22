@@ -1,0 +1,26 @@
+[
+{
+  "directory": "C:/Users/JanSk/Desktop/LAB4/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -g -std=c++17 -Wall -Wextra -o CMakeFiles\\Arkanoid.dir\\src\\main.cpp.obj -c C:\\Users\\JanSk\\Desktop\\LAB4\\src\\main.cpp",
+  "file": "C:/Users/JanSk/Desktop/LAB4/src/main.cpp",
+  "output": "C:/Users/JanSk/Desktop/LAB4/build/CMakeFiles/Arkanoid.dir/src/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/JanSk/Desktop/LAB4/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -g -std=c++17 -Wall -Wextra -o CMakeFiles\\Arkanoid.dir\\src\\Game.cpp.obj -c C:\\Users\\JanSk\\Desktop\\LAB4\\src\\Game.cpp",
+  "file": "C:/Users/JanSk/Desktop/LAB4/src/Game.cpp",
+  "output": "C:/Users/JanSk/Desktop/LAB4/build/CMakeFiles/Arkanoid.dir/src/Game.cpp.obj"
+},
+{
+  "directory": "C:/Users/JanSk/Desktop/LAB4/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -g -std=c++17 -Wall -Wextra -o CMakeFiles\\Arkanoid.dir\\src\\Menu.cpp.obj -c C:\\Users\\JanSk\\Desktop\\LAB4\\src\\Menu.cpp",
+  "file": "C:/Users/JanSk/Desktop/LAB4/src/Menu.cpp",
+  "output": "C:/Users/JanSk/Desktop/LAB4/build/CMakeFiles/Arkanoid.dir/src/Menu.cpp.obj"
+},
+{
+  "directory": "C:/Users/JanSk/Desktop/LAB4/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -g -std=c++17 -Wall -Wextra -o CMakeFiles\\Arkanoid.dir\\src\\GameState.cpp.obj -c C:\\Users\\JanSk\\Desktop\\LAB4\\src\\GameState.cpp",
+  "file": "C:/Users/JanSk/Desktop/LAB4/src/GameState.cpp",
+  "output": "C:/Users/JanSk/Desktop/LAB4/build/CMakeFiles/Arkanoid.dir/src/GameState.cpp.obj"
+}
+]
